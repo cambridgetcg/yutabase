@@ -466,3 +466,7 @@ retains its own terms.
 
 *Candidate `0.1.0-candidate.1` · drafted by Yu + collaborators · the name is
 Yu's · the lol remains structural.*
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
